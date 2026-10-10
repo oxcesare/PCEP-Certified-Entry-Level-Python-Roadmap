@@ -7,8 +7,10 @@
 
 #Captura de datos
 def calcualrVentas():
+
     #Vector de productos
     productos = ["Laptop", "Smartphone", "Tablet"]
+
     #matriz de  3x3 Declara una matriz de 3x3 (3 productos x 3 días) inicializada en cero.
     ventas = [[0] * 3 for _ in range(3)]
 
